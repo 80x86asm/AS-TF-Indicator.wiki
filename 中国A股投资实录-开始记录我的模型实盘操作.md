@@ -15,7 +15,7 @@ QQ交流: 643439947
 没有太多原因来解释我为什么要这样. 核心关键是: 金融是一门科学, 我花费了3年的时间终于把表哥的股票模型量化出来. 那么今日(2020-10-15)开始要综合记录使用这个模型的实盘过程中的: 投资心态, 思维, 以及各种想法.  
   
 # [关于表哥股票模型介绍]  
-[ https://github.com/80x86asm/AS-TF-Indicator](https://github.com/80x86asm/AS-TF-Indicator)  
+[ https://github.com/80x86asm/AS-TF-Indicator/wiki/A股大盘活跃真伪性指标](https://github.com/80x86asm/AS-TF-Indicator/wiki/A股大盘活跃真伪性指标)  
   
 # [开始记录]  
 声明: 任何记录仅是个人看法, 因此如有外界金融人士对本记录的评价, 本人将不进行回复.  
