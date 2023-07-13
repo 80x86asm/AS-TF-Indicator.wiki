@@ -3,8 +3,8 @@
 出生日期: 1981.XX.XX  
 个人网站: https://www.x86asm.org  
 QQ交流: 643439947  
-编程生涯: 2001年~至今[准备20年啦]  
-职业生涯: 17年  
+编程生涯: 2001年~至今[准备22年啦]  
+职业生涯: 19年  
 开发语言: C/C++、80x86ASM、PHP、Perl、Objective-C、Object Pascal、C#、Python、JavaScript  
 开发工具: Visual Studio、Delphi、XCode、Eclipse、Android Stuido  
 技能种类: 逆向 驱动 磁盘 文件  
